@@ -6,7 +6,7 @@ This project uses a **Convolutional Neural Network (CNN)** to identify different
 
 ## 🖼️ Project Output
 
-![Solar Panel Condition Detection Output](assets/solar-panel-overview.png)
+![Solar Panel Condition Detection Output](solar-panel-overview.png)
 
 *Illustrative output showing the six solar panel condition categories and an example detection interface.*
 
