@@ -1,0 +1,2 @@
+cnn_model1.h5 filter=lfs diff=lfs merge=lfs -text
+Dataset_solar/** filter=lfs diff=lfs merge=lfs -text
